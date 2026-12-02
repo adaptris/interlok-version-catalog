@@ -485,9 +485,9 @@ csvValidatorJavaApi = { module = "uk.gov.nationalarchives:csv-validator-java-api
 gfcSemver = { module = "com.gilt:gfc-semver_2.11", version.ref = "gfcSemver" }
 superCsv = { module = "net.sf.supercsv:super-csv", version.ref = "superCsv" }
 jacksonBom = { module = "com.fasterxml.jackson:jackson-bom", version.ref = "jackson" }
-jacksonDatabind = { module = "com.fasterxml.jackson.core:jackson-databind" }
-jacksonCore = { module = "com.fasterxml.jackson.core:jackson-core" }
-jacksonAnnotations = { module = "com.fasterxml.jackson.core:jackson-annotations" }
+jacksonDatabind = { module = "com.fasterxml.jackson.core:jackson-databind", version.ref = "jackson" }
+jacksonCore = { module = "com.fasterxml.jackson.core:jackson-core", version.ref = "jackson" }
+jacksonAnnotations = { module = "com.fasterxml.jackson.core:jackson-annotations", version.ref = "jackson" }
 guava = { module = "com.google.guava:guava", version.ref = "guava" }
 jcloudsCore = { module = "org.apache.jclouds:jclouds-core", version.ref = "jclouds" }
 jcloudsBlobstore = { module = "org.apache.jclouds:jclouds-blobstore", version.ref = "jclouds" }
