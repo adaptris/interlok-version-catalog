@@ -283,8 +283,8 @@ dependencies {
     api libs.superCsv
     api libs.jacksonBom
     api libs.jacksonDatabind
-    api.libs.jacksonCore
-    api.libs.jacksonAnnotations
+    api libs.jacksonCore
+    api libs.jacksonAnnotations
     api libs.guava
     api libs.jcloudsCore
     api libs.jcloudsBlobstore
