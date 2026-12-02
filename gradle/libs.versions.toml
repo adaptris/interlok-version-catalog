@@ -133,6 +133,7 @@ superCsv = "2.4.0"
 csvValidatorJavaApi = "1.4.0"
 gfcSemver = "0.0.5"
 jackson = "2.22.4"
+jacksonAnnotations = "2.22"
 guava = "33.8.0-jre"
 micrometer = "1.17.2"
 jgroups = "5.4.6.Final"
@@ -487,7 +488,7 @@ superCsv = { module = "net.sf.supercsv:super-csv", version.ref = "superCsv" }
 jacksonBom = { module = "com.fasterxml.jackson:jackson-bom", version.ref = "jackson" }
 jacksonDatabind = { module = "com.fasterxml.jackson.core:jackson-databind", version.ref = "jackson" }
 jacksonCore = { module = "com.fasterxml.jackson.core:jackson-core", version.ref = "jackson" }
-jacksonAnnotations = { module = "com.fasterxml.jackson.core:jackson-annotations", version.ref = "jackson" }
+jacksonAnnotations = { module = "com.fasterxml.jackson.core:jackson-annotations", version.ref = "jacksonAnnotations" }
 guava = { module = "com.google.guava:guava", version.ref = "guava" }
 jcloudsCore = { module = "org.apache.jclouds:jclouds-core", version.ref = "jclouds" }
 jcloudsBlobstore = { module = "org.apache.jclouds:jclouds-blobstore", version.ref = "jclouds" }
