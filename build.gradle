@@ -106,6 +106,23 @@ dependencies {
     api libs.jettyServlet
     api libs.jettyWebapp
     api libs.jettyHttp
+    api libs.jettySecurity
+    api libs.jettyXml
+    api libs.jettyHttp2Hpack
+    api libs.jettyHttp2Common
+    api libs.jettyHttp2Server
+    api libs.jettyHttp2Client
+    api libs.jettyEe10Servlet
+    api libs.jettyEe10Servlets
+    api libs.jettyEe10Webapp
+    api libs.jettyEe10Annotations
+    api libs.jettyEe10Plus
+    api libs.jettyEe10Quickstart
+    api libs.jettyEe10WebsocketJakartaServer
+    api libs.jettyEe10WebsocketJakartaClient
+    api libs.jettyEe8Webapp
+    api libs.jettyEe8Plus
+    api libs.jettyEe8Annotations
     api libs.jettyUtil
     api libs.jettyAlpnClient
     api libs.jettyAlpnJavaClient
@@ -121,10 +138,10 @@ dependencies {
     api libs.jettyRewrite
     api libs.jettyServlets
     api libs.jettyUtilAjax
-    api libs.jettyHpack
-    api libs.jettyHttp2Common
-    api libs.jettyHttp2Server
-    api libs.jettyHttp2Client
+    api libs.http2Hpack
+    api libs.http2Common
+    api libs.http2Server
+    api libs.http2Client
     api libs.jettyWebsocketJavaxServer
     api libs.jettyWebsocketJavaxClient
     api libs.jettyBom
