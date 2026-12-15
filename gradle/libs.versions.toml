@@ -47,7 +47,7 @@ asm = "9.11.1"
 mysqlDriver = "8.0.33"
 slf4j = "2.0.20"
 log4j2 = "2.25.5"
-jetty = "10.0.26"
+jetty = "12.1.16"
 jolokia = "1.7.2"
 junit = "5.13.4"
 junitPlatform = "1.13.4"
@@ -262,6 +262,21 @@ jettyJndi = { module = "org.eclipse.jetty:jetty-jndi", version.ref = "jetty" }
 jettyJmx = { module = "org.eclipse.jetty:jetty-jmx", version.ref = "jetty" }
 jettyHttp = { module = "org.eclipse.jetty:jetty-http", version.ref = "jetty" }
 jettyIo = { module = "org.eclipse.jetty:jetty-io", version.ref = "jetty" }
+jettyHttp2Hpack = { module = "org.eclipse.jetty.http2:jetty-http2-hpack", version.ref = "jetty" }
+jettyHttp2Common = { module = "org.eclipse.jetty.http2:jetty-http2-common", version.ref = "jetty" }
+jettyHttp2Server = { module = "org.eclipse.jetty.http2:jetty-http2-server", version.ref = "jetty" }
+jettyHttp2Client = { module = "org.eclipse.jetty.http2:jetty-http2-client", version.ref = "jetty" }
+jettyEe10Servlet = { module = "org.eclipse.jetty.ee10:jetty-ee10-servlet", version.ref = "jetty" }
+jettyEe10Servlets = { module = "org.eclipse.jetty.ee10:jetty-ee10-servlets", version.ref = "jetty" }
+jettyEe10Webapp = { module = "org.eclipse.jetty.ee10:jetty-ee10-webapp", version.ref = "jetty" }
+jettyEe10Annotations = { module = "org.eclipse.jetty.ee10:jetty-ee10-annotations", version.ref = "jetty" }
+jettyEe10Plus = { module = "org.eclipse.jetty.ee10:jetty-ee10-plus", version.ref = "jetty" }
+jettyEe10Quickstart = { module = "org.eclipse.jetty.ee10:jetty-ee10-quickstart", version.ref = "jetty" }
+jettyEe10WebsocketJakartaServer = { module = "org.eclipse.jetty.ee10.websocket:jetty-ee10-websocket-jakarta-server", version.ref = "jetty" }
+jettyEe10WebsocketJakartaClient = { module = "org.eclipse.jetty.ee10.websocket:jetty-ee10-websocket-jakarta-client", version.ref = "jetty" }
+jettyEe8Webapp = { module = "org.eclipse.jetty.ee8:jetty-ee8-webapp", version.ref = "jetty" }
+jettyEe8Plus = { module = "org.eclipse.jetty.ee8:jetty-ee8-plus", version.ref = "jetty" }
+jettyEe8Annotations = { module = "org.eclipse.jetty.ee8:jetty-ee8-annotations", version.ref = "jetty" }
 jettySecurity = { module = "org.eclipse.jetty:jetty-security", version.ref = "jetty" }
 jettyPlus = { module = "org.eclipse.jetty:jetty-plus", version.ref = "jetty" }
 jettyXml = { module = "org.eclipse.jetty:jetty-xml", version.ref = "jetty" }
@@ -275,10 +290,10 @@ jettyQuickstart = { module = "org.eclipse.jetty:jetty-quickstart", version.ref =
 jettyRewrite = { module = "org.eclipse.jetty:jetty-rewrite", version.ref = "jetty" }
 jettyServlets = { module = "org.eclipse.jetty:jetty-servlets", version.ref = "jetty" }
 jettyUtilAjax = { module = "org.eclipse.jetty:jetty-util-ajax", version.ref = "jetty" }
-jettyHpack = { module = "org.eclipse.jetty.http2:http2-hpack", version.ref = "jetty" }
-jettyHttp2Common = { module = "org.eclipse.jetty.http2:http2-common", version.ref = "jetty" }
-jettyHttp2Server = { module = "org.eclipse.jetty.http2:http2-server", version.ref = "jetty" }
-jettyHttp2Client = { module = "org.eclipse.jetty.http2:http2-client", version.ref = "jetty" }
+http2Hpack = { module = "org.eclipse.jetty.http2:http2-hpack", version.ref = "jetty" }
+http2Common = { module = "org.eclipse.jetty.http2:http2-common", version.ref = "jetty" }
+http2Server = { module = "org.eclipse.jetty.http2:http2-server", version.ref = "jetty" }
+http2Client = { module = "org.eclipse.jetty.http2:http2-client", version.ref = "jetty" }
 jettyWebsocketJavaxServer = { module = "org.eclipse.jetty.websocket:websocket-javax-server", version.ref = "jetty" }
 jettyWebsocketJavaxClient = { module = "org.eclipse.jetty.websocket:websocket-javax-client", version.ref = "jetty" }
 jettyBom = { module = "org.eclipse.jetty:jetty-bom", version.ref = "jetty" }
